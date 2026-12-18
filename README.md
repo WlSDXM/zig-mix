@@ -17,6 +17,11 @@ A turntable-style pitch fader for [zig~zag](https://www.zig-zag.fm). Speed the m
 - **Move it anywhere**: drag the fader by its handle; tick *keep open* to leave it out while you browse
 - **Boat parties**: switches itself off so you stay in sync with everyone on the boat
 
+## Why it's off in boat parties
+In a boat party everyone hears the same track at the same moment. Speeding up or slowing down would put you out of sync with the boat, so the fader pauses while you're on board and picks up again when you leave.
+
+A "key only" mode (change the pitch, keep the speed) was tested, but it isn't possible to do cleanly from a userscript: it means processing the sound inside YouTube's player, and YouTube's security rules block the clean way to do that. The only method left caused crackling, even when it didn't change the sound at all.
+
 ## Keys
 | Windows | Mac | |
 |---|---|---|
