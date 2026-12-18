@@ -6,7 +6,6 @@ A turntable-style pitch fader for [zig~zag](https://www.zig-zag.fm). Speed the m
 [zig\~zag pitch fader on ZigZag FM, watch on YouTube](https://youtu.be/djQ3p8uqfiA)
 
 ## Screenshots
-<img width="244" height="478" alt="Screenshot 2026-12-18 135513" src="https://github.com/user-attachments/assets/ddc2f506-7563-49da-a835-f9078b14efab" />
 <img width="352" height="612" alt="Screenshot 2026-12-18 135526" src="https://github.com/user-attachments/assets/698cf777-106b-421e-a632-0dd12bf55317" />
 
 ## Features
