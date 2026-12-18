@@ -2,6 +2,13 @@
 
 A turntable-style pitch fader for [zig~zag](https://www.zig-zag.fm). Speed the music up or slow it down like a record, right from zig~zag's player bar.
 
+## Video
+[zig~zag pitch fader on ZigZag FM, watch on YouTube]([https://youtu.be/AMtiHZoUF2M](https://youtu.be/djQ3p8uqfiA))
+
+##Screenshots
+<img width="244" height="478" alt="Screenshot 2026-12-18 135513" src="https://github.com/user-attachments/assets/ddc2f506-7563-49da-a835-f9078b14efab" />
+<img width="352" height="612" alt="Screenshot 2026-12-18 135526" src="https://github.com/user-attachments/assets/385469ee-1e4b-430e-aa1d-9a1978658672" />
+
 ## Features
 - **Pitch fader** with **±8%** and **±16%** ranges, like a Technics deck (double-click it for 0)
 - **Nudge buttons**: −1, −0.1, +0.1, +1 (the mouse wheel over the fader nudges too)
@@ -22,4 +29,4 @@ A turntable-style pitch fader for [zig~zag](https://www.zig-zag.fm). Speed the m
 2. Open `zigzag-pitch.user.js` from the latest release and click **Install**.
 3. Reload zig~zag. The **±0.0%** button appears just left of the volume.
 
-The script runs in two places: on zig~zag (the fader) and inside zig~zag's YouTube player (to change the speed), so leave both of its @match lines on.
+The script runs on zig\~zag and inside its YouTube player (that's how it changes the speed), so keep both of its @match lines if you edit its settings.
