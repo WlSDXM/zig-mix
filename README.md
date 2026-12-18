@@ -7,7 +7,8 @@ A turntable-style pitch fader for [zig~zag](https://www.zig-zag.fm). Speed the m
 
 ##Screenshots
 <img width="244" height="478" alt="Screenshot 2026-12-18 135513" src="https://github.com/user-attachments/assets/ddc2f506-7563-49da-a835-f9078b14efab" />
-<img width="352" height="612" alt="Screenshot 2026-12-18 135526" src="https://github.com/user-attachments/assets/385469ee-1e4b-430e-aa1d-9a1978658672" />
+<img width="352" height="612" alt="Screenshot 2026-12-18 135526" src="https://github.com/user-attachments/assets/698cf777-106b-421e-a632-0dd12bf55317" />
+
 
 ## Features
 - **Pitch fader** with **±8%** and **±16%** ranges, like a Technics deck (double-click it for 0)
