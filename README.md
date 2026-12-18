@@ -3,7 +3,7 @@
 A turntable-style pitch fader for [zig~zag](https://www.zig-zag.fm). Speed the music up or slow it down like a record, right from zig~zag's player bar.
 
 ## Video
-[zig~zag pitch fader on ZigZag FM, watch on YouTube]([https://youtu.be/AMtiHZoUF2M](https://youtu.be/djQ3p8uqfiA))
+[zig\~zag pitch fader on ZigZag FM, watch on YouTube](https://youtu.be/djQ3p8uqfiA)
 
 ##Screenshots
 <img width="244" height="478" alt="Screenshot 2026-12-18 135513" src="https://github.com/user-attachments/assets/ddc2f506-7563-49da-a835-f9078b14efab" />
