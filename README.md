@@ -22,6 +22,11 @@ DJ tools for [zig\~zag](https://www.zig-zag.fm), right in its player bar. Former
 - **Full view** with every section at once, a spinning boat logo, and a frosted look that follows your zig\~zag theme's colours
 - **Boat parties**: the pitch fader waits while you're on a boat so you stay in sync; EQ, echo, FX and fades only change what *you* hear, so they keep working
 
+## Why the pitch fader pauses in boat parties
+- **Everyone on a boat hears the same moment of the same track.** zig\~zag keeps every passenger in sync with the captain. Speeding up or slowing down would drift you away from everyone else, and zig\~zag would keep pulling you back.
+- **A "key only" mode doesn't work either.** Changing the key without changing the speed means processing the sound inside YouTube's player. YouTube's security rules block the clean way to do that, and the only way left adds crackles, even when it changes nothing.
+- **So on a boat, the fader waits** and comes back as soon as you're on your own again. EQ, echo, FX and fades still work, because they only change what *you* hear.
+
 ## Keys
 | Windows | Mac | |
 |---|---|---|
