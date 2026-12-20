@@ -25,6 +25,7 @@ DJ tools for [zig\~zag](https://www.zig-zag.fm), right in its player bar. Former
 - **Backup**: export and import your settings, MIDI mappings, snapshots and cues as one file
 - **MIDI controllers**: teach any pad, knob or jog wheel any action with *learn* (pad lights on controllers that have them)
 - **Full view** with every section at once, a spinning boat logo, and a frosted look that follows your zig\~zag theme's colours
+- **Pop-out window**: put the panel in its own window, on another monitor if you like (your browser may ask to allow pop-ups)
 - **Boat parties**: the pitch fader, tape stop and rewind wait while you're on a boat so you stay in sync; EQ, echo, FX, samples and fades only change what *you* hear, so they keep working
 
 ## Why the pitch fader pauses in boat parties
