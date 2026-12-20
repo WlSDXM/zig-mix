@@ -32,6 +32,11 @@ DJ tools for [zig\~zag](https://www.zig-zag.fm), right in its player bar. Former
 - **A "key only" mode doesn't work either.** Changing the key without changing the speed means processing the sound inside YouTube's player. YouTube's security rules block the clean way to do that, and the only way left adds crackles, even when it changes nothing.
 - **So on a boat, the fader waits** and comes back as soon as you're on your own again. EQ, echo, FX and fades still work, because they only change what *you* hear.
 
+## Maybe someday: captain FX
+Right now zig\~mix only changes what *you* hear. On a boat, the other passengers hear the plain track.
+
+A future idea is **captain FX**: when you're captain, your EQ, filter, FX, echo and sample hits would play for everyone on the boat. That works best built into zig\~zag itself, so if enough people are interested, I'll ask the zig\~zag devs about it. Want it? Star the repo or open an issue saying so.
+
 ## Keys
 | Windows | Mac | |
 |---|---|---|
