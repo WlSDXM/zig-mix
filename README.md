@@ -1,14 +1,14 @@
-# zig~mix
-DJ tools for [zig\~zag](https://www.zig-zag.fm), right in its player bar. Formerly **zig\~zag pitch fader**.
+# zig\~mix
+
+DJ tools for [zig\~zag](https://www.zig-zag.fm), right in its player bar. Formerly **zig\~zag pitch fader** and **zig\~deck**.
 
 ## Demo
 ▶ [Watch zig\~mix in action on YouTube](https://youtu.be/fpxjiHh_NSo)
 
 ## Screenshots
-<img width="648" height="554" alt="zigmix-panel" src="https://github.com/user-attachments/assets/e57c5cdb-810d-4ee3-bbd6-5f1977c60fc8" />
-<img width="1123" height="896" alt="zigmix-full-view" src="https://github.com/user-attachments/assets/315f75b2-4929-4482-9982-9fe8faa9ecf5" />
+<img width="648" height="554" alt="zig~mix panel" src="https://github.com/user-attachments/assets/2abeb466-7285-4c10-9bf3-a9a28ab8e832" />
 
-
+<img width="1123" height="896" alt="zig~mix full view" src="https://github.com/user-attachments/assets/bf565d4a-6f1c-4d95-9ba7-10d71bf01777" />
 
 ## Features
 - **Pitch fader** with **±8%**, **±16%** and **±30%** ranges, nudge buttons, pitch bend and **slowed** / **sped up** presets
@@ -16,14 +16,16 @@ DJ tools for [zig\~zag](https://www.zig-zag.fm), right in its player bar. Former
 - **BPM sync**: matches each new track to the tempo of the last one; beat detection finds the BPM and beat 1 when zig\~zag doesn't know it
 - **Track info**: key in Camelot notation, whether it mixes with the last track, and a bar / phrase counter
 - **Hot cues** (4 per track, remembered), **loops** (1 / 2 / 4 / 8 beats, halve / double), **beat jump**, **quantize**, **slip mode**, **tap tempo**, **auto-cue**
-- **EQ**: bass / mid / treble with kills
+- **EQ**: bass / mid / treble with kills, plus **auto-gain** that evens out loud and quiet tracks
 - **Echo**: beat-synced, with **echo hold** and **echo out**
-- **FX**: filter, reverb (6 spaces), flanger, phaser, trance gate, auto-pan, radio, saturation, bitcrush, vinyl crackle, riser, reverb out, tape stop, plus **snapshots** of your EQ + FX
+- **FX**: filter, reverb (6 spaces), flanger, phaser, trance gate, auto-pan, radio, saturation, bitcrush, vinyl crackle, riser (it can fade out over a bar when you let go), reverb out, tape stop, **rewind** (the track spins backwards and drops back in), plus **snapshots** of your EQ + FX
 - **Fades** between tracks and quick fades when you skip, **vinyl brake & spin-up**, a **countdown** and **beat light** on the button
+- **Sample pads**: four pads for your own sounds (air horns welcome)
 - **Mix log** you can copy as a tracklist
+- **Backup**: export and import your settings, MIDI mappings, snapshots and cues as one file
 - **MIDI controllers**: teach any pad, knob or jog wheel any action with *learn* (pad lights on controllers that have them)
 - **Full view** with every section at once, a spinning boat logo, and a frosted look that follows your zig\~zag theme's colours
-- **Boat parties**: the pitch fader waits while you're on a boat so you stay in sync; EQ, echo, FX and fades only change what *you* hear, so they keep working
+- **Boat parties**: the pitch fader, tape stop and rewind wait while you're on a boat so you stay in sync; EQ, echo, FX, samples and fades only change what *you* hear, so they keep working
 
 ## Why the pitch fader pauses in boat parties
 - **Everyone on a boat hears the same moment of the same track.** zig\~zag keeps every passenger in sync with the captain. Speeding up or slowing down would drift you away from everyone else, and zig\~zag would keep pulling you back.
@@ -42,7 +44,7 @@ DJ tools for [zig\~zag](https://www.zig-zag.fm), right in its player bar. Former
 
 ## Install
 1. Install [Tampermonkey](https://www.tampermonkey.net/) (or Violentmonkey).
-2. Open `zigzag-deck.user.js` from the latest release and click **Install**.
+2. Open `zigzag-mix.user.js` from the latest release and click **Install**.
 3. Reload zig\~zag. The **±0.0%** button appears just left of the volume.
 
 Already have **zig\~zag pitch fader**? It updates to zig\~mix itself, and your settings carry over.
