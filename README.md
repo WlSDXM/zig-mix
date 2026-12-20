@@ -2,9 +2,17 @@
 
 DJ tools for [zig\~zag](https://www.zig-zag.fm), right in its player bar. Formerly **zig\~zag pitch fader**.
 
-##Screenshots
-<img width="648" height="554" alt="Screenshot 2026-12-20 170214" src="https://github.com/user-attachments/assets/2abeb466-7285-4c10-9bf3-a9a28ab8e832" />
-<img width="1123" height="896" alt="Screenshot 2026-12-20 170226" src="https://github.com/user-attachments/assets/bf565d4a-6f1c-4d95-9ba7-10d71bf01777" />
+## Screenshots
+<table>
+  <tr>
+    <td align="center"><img height="300" alt="zig~deck panel" src="https://github.com/user-attachments/assets/2abeb466-7285-4c10-9bf3-a9a28ab8e832" /></td>
+    <td align="center"><img height="300" alt="zig~deck full view" src="https://github.com/user-attachments/assets/bf565d4a-6f1c-4d95-9ba7-10d71bf01777" /></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>the panel</sub></td>
+    <td align="center"><sub>full view ⤢</sub></td>
+  </tr>
+</table>
 
 ## Features
 - **Pitch fader** with **±8%**, **±16%** and **±30%** ranges, nudge buttons, pitch bend and **slowed** / **sped up** presets
