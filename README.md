@@ -2,7 +2,7 @@
 DJ tools for [zig\~zag](https://www.zig-zag.fm), right in its player bar. Formerly **zig\~zag pitch fader**.
 
 ## Demo
-[![zig~mix demo](https://img.youtube.com/vi/fpxjiHh_NSo/maxresdefault.jpg)](https://youtu.be/fpxjiHh_NSo)
+▶ [Watch zig\~mix in action on YouTube](https://youtu.be/fpxjiHh_NSo)
 
 ## Screenshots
 <img width="648" height="554" alt="zigmix-panel" src="https://github.com/user-attachments/assets/e57c5cdb-810d-4ee3-bbd6-5f1977c60fc8" />
