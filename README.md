@@ -1,11 +1,14 @@
-# zig\~deck
-
+# zig~mix
 DJ tools for [zig\~zag](https://www.zig-zag.fm), right in its player bar. Formerly **zig\~zag pitch fader**.
 
-## Screenshots
-<img width="648" height="554" alt="zig~deck panel" src="https://github.com/user-attachments/assets/2abeb466-7285-4c10-9bf3-a9a28ab8e832" />
+## Demo
+[![zig~mix demo](https://img.youtube.com/vi/fpxjiHh_NSo/maxresdefault.jpg)](https://youtu.be/fpxjiHh_NSo)
 
-<img width="1123" height="896" alt="zig~deck full view" src="https://github.com/user-attachments/assets/bf565d4a-6f1c-4d95-9ba7-10d71bf01777" />
+## Screenshots
+<img width="648" height="554" alt="zigmix-panel" src="https://github.com/user-attachments/assets/e57c5cdb-810d-4ee3-bbd6-5f1977c60fc8" />
+<img width="1123" height="896" alt="zigmix-full-view" src="https://github.com/user-attachments/assets/315f75b2-4929-4482-9982-9fe8faa9ecf5" />
+
+
 
 ## Features
 - **Pitch fader** with **±8%**, **±16%** and **±30%** ranges, nudge buttons, pitch bend and **slowed** / **sped up** presets
@@ -42,6 +45,6 @@ DJ tools for [zig\~zag](https://www.zig-zag.fm), right in its player bar. Former
 2. Open `zigzag-deck.user.js` from the latest release and click **Install**.
 3. Reload zig\~zag. The **±0.0%** button appears just left of the volume.
 
-Already have **zig\~zag pitch fader**? It updates to zig\~deck by itself, and your settings carry over.
+Already have **zig\~zag pitch fader**? It updates to zig\~mix itself, and your settings carry over.
 
 The script runs in two places: on zig\~zag (the panel) and inside zig\~zag's YouTube player (for speed and sound), so leave all of its `@match` lines on.
