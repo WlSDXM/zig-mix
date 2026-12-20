@@ -1,36 +1,41 @@
-# zig~zag pitch fader
+# zig\~deck
 
-A turntable-style pitch fader for [zig~zag](https://www.zig-zag.fm). Speed the music up or slow it down like a record, right from zig~zag's player bar.
+DJ tools for [zig\~zag](https://www.zig-zag.fm), right in its player bar. Formerly **zig\~zag pitch fader**.
 
-## Video
-[zig\~zag pitch fader on ZigZag FM, watch on YouTube](https://youtu.be/djQ3p8uqfiA)
-
-## Screenshots
-<img width="352" height="612" alt="Screenshot 2026-12-18 135526" src="https://github.com/user-attachments/assets/698cf777-106b-421e-a632-0dd12bf55317" />
+##Screenshots
+<img width="648" height="554" alt="Screenshot 2026-12-20 170214" src="https://github.com/user-attachments/assets/2abeb466-7285-4c10-9bf3-a9a28ab8e832" />
+<img width="1123" height="896" alt="Screenshot 2026-12-20 170226" src="https://github.com/user-attachments/assets/bf565d4a-6f1c-4d95-9ba7-10d71bf01777" />
 
 ## Features
-- **Pitch fader** with **±8%** and **±16%** ranges, like a Technics deck (double-click it for 0)
-- **Nudge buttons**: −1, −0.1, +0.1, +1 (the mouse wheel over the fader nudges too)
+- **Pitch fader** with **±8%**, **±16%** and **±30%** ranges, nudge buttons, pitch bend and **slowed** / **sped up** presets
 - **Key lock**: change the tempo but keep the key, like a CDJ's master tempo
-- **Adjusted BPM** readout when zig~zag shows the track's BPM
-- **Back to 0 on each new track** (optional)
-- **Move it anywhere**: drag the fader by its handle; tick *keep open* to leave it out while you browse
-- **Boat parties**: switches itself off so you stay in sync with everyone on the boat
-
-## Why it's off in boat parties
-In a boat party everyone hears the same track at the same moment. Speeding up or slowing down would put you out of sync with the boat, so the fader pauses while you're on board and picks up again when you leave.
-
-A "key only" mode (change the pitch, keep the speed) was tested, but it isn't possible to do cleanly from a userscript: it means processing the sound inside YouTube's player, and YouTube's security rules block the clean way to do that. The only method left caused crackling, even when it didn't change the sound at all.
+- **BPM sync**: matches each new track to the tempo of the last one; beat detection finds the BPM and beat 1 when zig\~zag doesn't know it
+- **Track info**: key in Camelot notation, whether it mixes with the last track, and a bar / phrase counter
+- **Hot cues** (4 per track, remembered), **loops** (1 / 2 / 4 / 8 beats, halve / double), **beat jump**, **quantize**, **slip mode**, **tap tempo**, **auto-cue**
+- **EQ**: bass / mid / treble with kills
+- **Echo**: beat-synced, with **echo hold** and **echo out**
+- **FX**: filter, reverb (6 spaces), flanger, phaser, trance gate, auto-pan, radio, saturation, bitcrush, vinyl crackle, riser, reverb out, tape stop, plus **snapshots** of your EQ + FX
+- **Fades** between tracks and quick fades when you skip, **vinyl brake & spin-up**, a **countdown** and **beat light** on the button
+- **Mix log** you can copy as a tracklist
+- **MIDI controllers**: teach any pad, knob or jog wheel any action with *learn* (pad lights on controllers that have them)
+- **Full view** with every section at once, a spinning boat logo, and a frosted look that follows your zig\~zag theme's colours
+- **Boat parties**: the pitch fader waits while you're on a boat so you stay in sync; EQ, echo, FX and fades only change what *you* hear, so they keep working
 
 ## Keys
 | Windows | Mac | |
 |---|---|---|
 | Ctrl+Alt+↑ / ↓ | Ctrl+Option+↑ / ↓ | nudge ±0.1% (hold Shift for 1%) |
+| Ctrl+Alt+← / → (hold) | Ctrl+Option+← / → (hold) | pitch bend |
+| Ctrl+Alt+1–4 | Ctrl+Option+1–4 | hot cue (Shift to clear) |
+| Ctrl+Alt+L | Ctrl+Option+L | loop 4 beats / stop |
+| Ctrl+Alt+E (hold) | Ctrl+Option+E (hold) | echo out |
 | Ctrl+Alt+0 | Ctrl+Option+0 | back to 0 |
 
 ## Install
 1. Install [Tampermonkey](https://www.tampermonkey.net/) (or Violentmonkey).
-2. Open `zigzag-pitch.user.js` from the latest release and click **Install**.
-3. Reload zig~zag. The **±0.0%** button appears just left of the volume.
+2. Open `zigzag-deck.user.js` from the latest release and click **Install**.
+3. Reload zig\~zag. The **±0.0%** button appears just left of the volume.
 
-The script runs on zig\~zag and inside its YouTube player (that's how it changes the speed), so keep both of its @match lines if you edit its settings.
+Already have **zig\~zag pitch fader**? It updates to zig\~deck by itself, and your settings carry over.
+
+The script runs in two places: on zig\~zag (the panel) and inside zig\~zag's YouTube player (for speed and sound), so leave all of its `@match` lines on.
