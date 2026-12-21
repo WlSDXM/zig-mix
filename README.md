@@ -6,9 +6,9 @@ DJ tools for [zig\~zag](https://www.zig-zag.fm), right in its player bar. Former
 ▶ [Watch zig\~mix in action on YouTube](https://youtu.be/fpxjiHh_NSo)
 
 ## Screenshots
-<img width="648" height="554" alt="zig~mix panel" src="https://github.com/user-attachments/assets/2abeb466-7285-4c10-9bf3-a9a28ab8e832" />
+<img width="601" height="520" alt="zig~mix panel" src="PASTE-PANEL-LINK-HERE" />
 
-<img width="1123" height="896" alt="zig~mix full view" src="https://github.com/user-attachments/assets/bf565d4a-6f1c-4d95-9ba7-10d71bf01777" />
+<img width="1366" height="767" alt="zig~mix full view" src="PASTE-FULL-VIEW-LINK-HERE" />
 
 ## Features
 - **Pitch fader** with **±8%**, **±16%** and **±30%** ranges, nudge buttons, pitch bend and **slowed** / **sped up** presets
