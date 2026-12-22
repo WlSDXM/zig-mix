@@ -24,6 +24,7 @@ DJ tools for [zig\~zag](https://www.zig-zag.fm), right in its player bar. Former
 - **Mix log** you can copy as a tracklist
 - **Backup**: export and import your settings, MIDI mappings, snapshots and cues as one file
 - **MIDI controllers**: teach any pad, knob or jog wheel any action with *learn* (pad lights on controllers that have them)
+- **Soundboard pads**: put zig\~zag's Captain Soundboard and siren on your MIDI pads, including a held pad for the siren's TRIG
 - **Full view** with every section at once, a spinning boat logo, and a frosted look that follows your zig\~zag theme's colours
 - **Pop-out window**: put the panel in its own window, on another monitor if you like (your browser may ask to allow pop-ups)
 - **Boat parties**: the pitch fader, tape stop and rewind wait while you're on a boat so you stay in sync; EQ, echo, FX, samples and fades only change what *you* hear, so they keep working
@@ -52,7 +53,7 @@ A future idea is **captain FX**: when you're captain, your EQ, filter, FX, echo 
 1. Install [Tampermonkey](https://www.tampermonkey.net/) (or Violentmonkey).
 2. Open `zigzag-mix.user.js` from the latest release and click **Install**.
 3. Reload zig\~zag. The **±0.0%** button appears just left of the volume.
-
+   
 Already have **zig\~zag pitch fader**? It updates to zig\~mix itself, and your settings carry over.
 
 The script runs in two places: on zig\~zag (the panel) and inside zig\~zag's YouTube player (for speed and sound), so leave all of its `@match` lines on.
