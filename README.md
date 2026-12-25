@@ -16,7 +16,7 @@ DJ tools for [zig\~zag](https://www.zig-zag.fm), right in its player bar. Former
 - **BPM sync**: matches each new track to the tempo of the last one; beat detection finds the BPM and beat 1 when zig\~zag doesn't know it
 - **Track info**: key in Camelot notation, whether it mixes with the last track, and a bar / phrase counter
 - **Hot cues** (4 per track, remembered), **loops** (1 / 2 / 4 / 8 beats, halve / double), **beat jump**, **quantize**, **slip mode**, **tap tempo**, **auto-cue**
-- **EQ**: a DJ-mixer **isolator** or classic mixer EQ, bass / mid / treble with kills, plus **auto-gain** that evens out loud and quiet tracks
+- **EQ**: a DJ-mixer **isolator** or classic mixer EQ, bass / mid / treble with kills, plus a **gain** slider and **auto-gain** that evens out loud and quiet tracks
 - **Echo**: beat-synced (1/8 to 2 beats) in four styles (digital, tape, dub, delay), with a tone knob, ping-pong, **echo hold** and **echo out**. Letting go fades the repeats out smoothly
 - **FX**: 24 dB filter with resonance, reverb (6 real-sounding spaces), flanger, phaser, trance gate, auto-pan, radio, saturation, bitcrush, vinyl crackle, riser (it can fade out over a bar when you let go), reverb out, tape stop, **rewind** (the track spins backwards and drops back in), plus **snapshots** of your EQ + FX
 - **Fades** between tracks and quick fades when you skip, **vinyl brake & spin-up**, a **countdown** and **beat light** on the button
